@@ -1,6 +1,6 @@
 # Image 1.0.1
 
-Bilder in unterschiedlichen Größen hinzufügen. Entwickelt von Anna Svensson.
+Bilder in unterschiedlichen Größen hinzufügen. Erweiterung für Yellow. Entwickelt von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 

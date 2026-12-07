@@ -1,6 +1,6 @@
 # Image 1.0.1
 
-Add images and thumbnails. Developed by Anna Svensson.
+Add images and thumbnails. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 

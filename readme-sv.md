@@ -1,6 +1,6 @@
 # Image 1.0.1
 
-Lägg till bilder och miniatyrbilder. Utvecklad av Anna Svensson.
+Lägg till bilder och miniatyrbilder. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
