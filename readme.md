@@ -74,5 +74,3 @@ The following settings can be configured in file `system/extensions/yellow-syste
 ## Acknowledgements
 
 This extension includes a photo by Alejandro Escamilla. Thank you for the beautiful photo.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

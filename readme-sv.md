@@ -75,5 +75,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 ## Tack
 
 Detta tillägg innehåller ett foto av Alejandro Escamilla. Tack för det vackra fotot.
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).

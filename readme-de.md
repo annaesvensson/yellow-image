@@ -74,5 +74,3 @@ Die folgenden Einstellungen können in der Datei `system/extensions/yellow-syste
 ## Danksagung
 
 Diese Erweiterung enthält ein Foto von Alejandro Escamilla. Danke für das schöne Foto.
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).
